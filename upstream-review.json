@@ -6,11 +6,11 @@
         "path": "Surge/Module/Blockads.sgmodule",
         "ref": "main",
         "repo": "thNylHx/Tools",
-        "revision": "1e7ab6767541beb77681c1fada0f3ec312f75c9e",
-        "sha256": "b939b8f2dcd1392d69e2a9c0e1c290fab6b4eeabd74d5f9ad5bcc17332883182",
-        "url": "https://raw.githubusercontent.com/thNylHx/Tools/1e7ab6767541beb77681c1fada0f3ec312f75c9e/Surge/Module/Blockads.sgmodule"
+        "revision": "e867c4c2fae6d94934b2ab70bee86441e6529ebd",
+        "sha256": "3acd591ca73aec7a907106f2d3f16084791d51fb21ef1f0609f63e79a999b2de",
+        "url": "https://raw.githubusercontent.com/thNylHx/Tools/e867c4c2fae6d94934b2ab70bee86441e6529ebd/Surge/Module/Blockads.sgmodule"
       },
-      "status": "reviewed"
+      "status": "needs_review"
     }
   ],
   "weibo": [
